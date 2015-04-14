@@ -1,5 +1,5 @@
-#Introduction#
-##I readed about Eclipse Labs at##
+##Introduction##
+I readed about Eclipse Labs at
 
 - http://planeteclipse.org/planet/
 - http://sidelab.wordpress.com/2010/05/15/eclipse-labs-let-community-know-about-your-eclipse-projects/
