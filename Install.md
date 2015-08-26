@@ -3,7 +3,7 @@ Install using the Update Manager or extract zip file to eclipse/dropin folder.
 
 ##Details##
 ###The Update Site URL###
-http://logviewer.eclipselabs.org.codespot.com/git/de.anbos.eclipse.logviewer.update/
+http://anbos.de/eclipse/logviewer-updatesite
 
 ###Generall install descriptions###
 http://wiki.eclipse.org/FAQ_How_do_I_update_Eclipse%3F
