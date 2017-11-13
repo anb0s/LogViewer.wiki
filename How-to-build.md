@@ -28,14 +28,14 @@
 * use `Run | Debug As | Eclipse Application` and wait until the new Eclipse instance is opened
 * use LogViewer, set breakpoint etc. :)
 
-## Building EasyShell plugin with update site for testing
+## Building LogViewer plugin with update site for testing
   * go to project **LogViewer**
   * build
     * from Eclipse: run launch configuration `LogViewer-Testing-Build`
     * from commandline / headless / CI server: `mvn clean verify` with parameter `site.dir=testing`
   * go to project **de.anbos.eclipse.logviewer.site** and use one of:
     * directory `target\repository` OR
-    * zip file e.g. `target\de.anbos.logviewer.easyshell.site-0.9.9-SNAPSHOT.zip` OR
+    * zip file e.g. `target\de.anbos.logviewer.logviewer.site-0.9.9-SNAPSHOT.zip` OR
     * last version from `updates\testing`
   * deploy
     * synchronize the directory `updates\testing` to project **LogViewer-gh-pages** directory `testing`
