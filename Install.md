@@ -1,12 +1,15 @@
-##Introduction##
-Install using the Update Manager or extract zip file to eclipse/dropin folder.
+## Introduction
 
-##Details##
-###The Update Site URL###
+Install using the Update Manager or extract zip file to **eclipse/dropin** folder.
+
+## Details
+
+### The Update Site URL
 http://anb0s.github.io/LogViewer
 
-###Generall install descriptions###
+### Generall install descriptions
 http://wiki.eclipse.org/FAQ_How_do_I_update_Eclipse%3F
 
-###How to use copy deployment (dropins) installation###
+### How to use copy deployment (dropins) installation
+
 http://www.ibm.com/developerworks/opensource/library/os-eclipse-equinox-p2/index.html?ca=dgr-eclpsw02os-eclipse-equinox-p2&S_TACT=105AGX59&S_CMP=GRsiteeclpsw02#N1007A
